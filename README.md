@@ -42,7 +42,7 @@ const harsh = {
 | [IntelliTrip](https://github.com/harshuCodes-git/IntelliTrip) | This project enables users to create tailored travel plans with high accuracy by inputting their... | JavaScript | [🌐&nbsp;Live](https://ai-travel-app-eta.vercel.app) | 0 |
 | [MindCureAI](https://github.com/harshuCodes-git/MindCureAI) | YouthCare is a mental health platform connecting students, parents, and doctors to promote... | JavaScript | — | 0 |
 | [Purple-Box-CRM](https://github.com/harshuCodes-git/Purple-Box-CRM) | 🟪 Purple Box is an AI-powered CRM designed to centralize and streamline e-commerce operations.... | TypeScript | [🌐&nbsp;Live](https://purple-box-crm-xi.vercel.app/) | 0 |
-| [litwits](https://github.com/harshuCodes-git/litwits) | Production-ready full-stack user management app (React + Node/Express + MongoDB) with... | JavaScript | — | 0 |
+| [litwits](https://github.com/harshuCodes-git/litwits) | A small, production-ready full-stack application: React (Vite) frontend, Node.js / Express REST... | JavaScript | — | 0 |
 | [health-project](https://github.com/harshuCodes-git/health-project) | Full-stack AI-powered healthcare web platform. | Go | — | 0 |
 | [golang-web-scraper](https://github.com/harshuCodes-git/golang-web-scraper) | A multi-platform web scraper built in Go. Supports scraping Instagram, GitHub, LinkedIn, and... | Go | — | 0 |
 | [learning_go](https://github.com/harshuCodes-git/learning_go) | Learning go | Go | — | 0 |
